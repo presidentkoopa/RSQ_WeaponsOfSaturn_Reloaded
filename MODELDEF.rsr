@@ -1,0 +1,782 @@
+// from BD22 VR's MODELDEF.rsr (RS_Brutal22WeaponsQ), by tools/port/mdl.py: the gun class names are this pack's
+
+Model RSQWS_MachineRifle
+{
+	Path "models/bd/Rifle"
+	Model 0 "Rifle.md3"
+	SurfaceSkin 0 0 "Rifle.png"
+	SurfaceSkin 0 1 "Rifle.png"
+	SurfaceSkin 0 2 "Rifle.png"
+	SurfaceSkin 0 3 "rsr_clear.png"
+	SurfaceSkin 0 4 "Rifle.png"
+	SurfaceSkin 0 5 "Rifle.png"
+	Model 1 "M203.md3"	// 1.30: the M203 stays on the gun while the hand reloads it
+	SurfaceSkin 1 0 "M203.png"
+	SurfaceSkin 1 1 "M203.png"
+	SurfaceSkin 1 2 "M203.png"
+	SurfaceSkin 1 3 "M203.png"
+	Scale -1.0000 1.0000 1.0000
+	Offset 0.348 -5.912 0.0
+	ZOffset -1.812
+	AngleOffset 3.854
+	PitchOffset 3.363
+	RollOffset 10.974	// batch 4 (lane B): gun to the FBX hand fitted from 1.92
+	NoInterpolation
+	FrameIndex RQRM A 0 3
+	FrameIndex RQRM A 1 3
+}
+
+Model RSQWS_MachineRifle
+{
+	Path "models/bd/Rifle"
+	Model 0 "Rifle.md3"
+	SurfaceSkin 0 0 "rsr_clear.png"
+	SurfaceSkin 0 1 "rsr_clear.png"
+	SurfaceSkin 0 2 "Rifle.png"
+	SurfaceSkin 0 3 "Rifle.png"
+	SurfaceSkin 0 4 "Rifle.png"
+	SurfaceSkin 0 5 "Rifle.png"
+	Model 1 "M203.md3"	// 1.30: the M203 stays on the gun while the hand reloads it
+	SurfaceSkin 1 0 "M203.png"
+	SurfaceSkin 1 1 "M203.png"
+	SurfaceSkin 1 2 "M203.png"
+	SurfaceSkin 1 3 "M203.png"
+	Scale -1.0000 1.0000 1.0000
+	Offset 0.348 -5.912 0.0
+	ZOffset -1.812
+	AngleOffset 3.854
+	PitchOffset 3.363
+	RollOffset 10.974	// batch 4 (lane B): gun to the FBX hand fitted from 1.92
+	NoInterpolation
+	FrameIndex RQRM B 0 3
+	FrameIndex RQRM B 1 3
+}
+
+Model RSR_GunParts
+{
+	Path "models/bd/Rifle"
+	Model 0 "Rifle.md3"
+	SurfaceSkin 0 0 "Rifle.png"
+	SurfaceSkin 0 1 "rsr_clear.png"
+	SurfaceSkin 0 2 "rsr_clear.png"
+	SurfaceSkin 0 3 "rsr_clear.png"
+	SurfaceSkin 0 4 "rsr_clear.png"
+	SurfaceSkin 0 5 "rsr_clear.png"
+	Scale -1.0000 1.0000 1.0000
+	Offset 0.348 -5.912 0.0
+	ZOffset -1.812
+	AngleOffset 3.854
+	PitchOffset 3.363
+	RollOffset 10.974	// batch 4 (lane B): gun to the FBX hand fitted from 1.92
+	NoInterpolation
+	FrameIndex RQRP B 0 3
+}
+
+Model RSR_GunParts
+{
+	Path "models/bd/Rifle"
+	Model 0 "Rifle.md3"
+	SurfaceSkin 0 0 "rsr_clear.png"
+	SurfaceSkin 0 1 "Rifle.png"
+	SurfaceSkin 0 2 "rsr_clear.png"
+	SurfaceSkin 0 3 "rsr_clear.png"
+	SurfaceSkin 0 4 "rsr_clear.png"
+	SurfaceSkin 0 5 "rsr_clear.png"
+	Scale -1.0000 1.0000 1.0000
+	Offset 0.348 -5.912 0.0
+	ZOffset -1.812
+	AngleOffset 3.854
+	PitchOffset 3.363
+	RollOffset 10.974	// batch 4 (lane B): gun to the FBX hand fitted from 1.92
+	NoInterpolation
+	FrameIndex RQRP C 0 3
+}
+
+Model RSR_GunParts
+{
+	Path "models/bd/Rifle"
+	Model 0 "Rifle.md3"
+	SurfaceSkin 0 0 "rsr_clear.png"
+	SurfaceSkin 0 1 "rsr_clear.png"
+	SurfaceSkin 0 2 "rsr_clear.png"
+	SurfaceSkin 0 3 "Rifle.png"
+	SurfaceSkin 0 4 "rsr_clear.png"
+	SurfaceSkin 0 5 "rsr_clear.png"
+	Scale -1.0000 1.0000 1.0000
+	Offset 0.348 -5.912 0.0
+	ZOffset -1.812
+	AngleOffset 3.854
+	PitchOffset 3.363
+	RollOffset 10.974	// batch 4 (lane B): gun to the FBX hand fitted from 1.92
+	NoInterpolation
+	FrameIndex RQRP A 0 3
+}
+
+Model RSQ_Hands
+{
+	Path "models/bd/Rifle"
+	Model 0 "Rifle.md3"
+	SurfaceSkin 0 0 "rsr_clear.png"
+	SurfaceSkin 0 1 "rsr_clear.png"
+	SurfaceSkin 0 2 "rsr_clear.png"
+	SurfaceSkin 0 3 "Rifle.png"
+	SurfaceSkin 0 4 "rsr_clear.png"
+	SurfaceSkin 0 5 "rsr_clear.png"
+	Scale -1.0000 1.0000 1.0000
+	Offset 0.0000 0.0000 0.0
+	ZOffset -5.0000
+	NoInterpolation
+	FrameIndex RQRP A 0 3
+}
+
+Model RSR_DroppedMag
+{
+	Path "models/bd/Rifle"
+	Model 0 "Rifle.md3"
+	SurfaceSkin 0 0 "rsr_clear.png"
+	SurfaceSkin 0 1 "rsr_clear.png"
+	SurfaceSkin 0 2 "rsr_clear.png"
+	SurfaceSkin 0 3 "Rifle.png"
+	SurfaceSkin 0 4 "rsr_clear.png"
+	SurfaceSkin 0 5 "rsr_clear.png"
+	Scale 0.3468 0.3468 0.3468
+	Offset -14.1698 -0.1433 0.0
+	ZOffset 1.6769
+	USEACTORPITCH
+	USEACTORROLL
+	FrameIndex RQRW A 0 3
+}
+
+Model RSQWS_Beretta
+{
+	Path "models/bd/BrutalPistol"
+	Model 0 "BrutalPistol.md3"
+	SurfaceSkin 0 0 "BrutalPistol.png"
+	SurfaceSkin 0 1 "BrutalPistol.png"
+	SurfaceSkin 0 2 "rsr_clear.png"
+	SurfaceSkin 0 3 "rsr_clear.png"
+	SurfaceSkin 0 4 "BrutalPistol.png"
+	SurfaceSkin 0 5 "BrutalPistol.png"
+	Scale -1.0000 1.0000 1.0000
+	Offset 0.820 -8.333 0.0
+	ZOffset -1.408
+	AngleOffset 3.854
+	PitchOffset 3.363
+	RollOffset 10.974	// BD 2.0 b1 (lane_c r5): gun to the FBX hand
+	NoInterpolation
+	FrameIndex RQPM A 0 3
+}
+
+
+Model RSQWS_Beretta
+{
+	Path "models/bd/BrutalPistol"
+	Model 0 "BrutalPistol.md3"
+	SurfaceSkin 0 0 "BrutalPistol.png"
+	SurfaceSkin 0 1 "rsr_clear.png"
+	SurfaceSkin 0 2 "BrutalPistol.png"
+	SurfaceSkin 0 3 "BrutalPistol.png"
+	SurfaceSkin 0 4 "BrutalPistol.png"
+	SurfaceSkin 0 5 "BrutalPistol.png"
+	Scale -1.0000 1.0000 1.0000
+	Offset 0.820 -8.333 0.0
+	ZOffset -1.408
+	AngleOffset 3.854
+	PitchOffset 3.363
+	RollOffset 10.974	// BD 2.0 b1 (lane_c r5): gun to the FBX hand
+	NoInterpolation
+	FrameIndex RQPM B 0 3
+}
+
+
+Model RSQWS_Beretta
+{
+	Path "models/bd/BrutalPistol"
+	Model 0 "BrutalPistol.md3"
+	SurfaceSkin 0 0 "BrutalPistol.png"
+	SurfaceSkin 0 1 "rsr_clear.png"
+	SurfaceSkin 0 2 "rsr_clear.png"
+	SurfaceSkin 0 3 "rsr_clear.png"
+	SurfaceSkin 0 4 "BrutalPistol.png"
+	SurfaceSkin 0 5 "BrutalPistol.png"
+	Scale -1.0000 1.0000 1.0000
+	Offset 0.820 -8.333 0.0
+	ZOffset -1.408
+	AngleOffset 3.854
+	PitchOffset 3.363
+	RollOffset 10.974	// BD 2.0 b1 (lane_c r5): gun to the FBX hand
+	NoInterpolation
+	FrameIndex RQPM C 0 3
+}
+
+
+Model RSR_GunParts
+{
+	Path "models/bd/BrutalPistol"
+	Model 0 "BrutalPistol.md3"
+	SurfaceSkin 0 0 "rsr_clear.png"
+	SurfaceSkin 0 1 "BrutalPistol.png"
+	SurfaceSkin 0 2 "rsr_clear.png"
+	SurfaceSkin 0 3 "rsr_clear.png"
+	SurfaceSkin 0 4 "rsr_clear.png"
+	SurfaceSkin 0 5 "rsr_clear.png"
+	Scale -1.0000 1.0000 1.0000
+	Offset 0.820 -8.333 0.0
+	ZOffset -1.408
+	AngleOffset 3.854
+	PitchOffset 3.363
+	RollOffset 10.974	// BD 2.0 b1 (lane_c r5): gun to the FBX hand
+	NoInterpolation
+	FrameIndex RQPP B 0 3
+}
+
+Model RSR_GunParts
+{
+	Path "models/bd/BrutalPistol"
+	Model 0 "BrutalPistol.md3"
+	SurfaceSkin 0 0 "rsr_clear.png"
+	SurfaceSkin 0 1 "rsr_clear.png"
+	SurfaceSkin 0 2 "BrutalPistol.png"
+	SurfaceSkin 0 3 "BrutalPistol.png"
+	SurfaceSkin 0 4 "rsr_clear.png"
+	SurfaceSkin 0 5 "rsr_clear.png"
+	Scale -1.0000 1.0000 1.0000
+	Offset 0.820 -8.333 0.0
+	ZOffset -1.408
+	AngleOffset 3.854
+	PitchOffset 3.363
+	RollOffset 10.974	// BD 2.0 b1 (lane_c r5): gun to the FBX hand
+	NoInterpolation
+	FrameIndex RQPP A 0 3
+}
+
+Model RSQ_Hands
+{
+	Path "models/bd/BrutalPistol"
+	Model 0 "BrutalPistol.md3"
+	SurfaceSkin 0 0 "rsr_clear.png"
+	SurfaceSkin 0 1 "rsr_clear.png"
+	SurfaceSkin 0 2 "BrutalPistol.png"
+	SurfaceSkin 0 3 "BrutalPistol.png"
+	SurfaceSkin 0 4 "rsr_clear.png"
+	SurfaceSkin 0 5 "rsr_clear.png"
+	Scale -1.0000 1.0000 1.0000
+	Offset 0.0000 0.0000 0.0
+	ZOffset -5.0000
+	NoInterpolation
+	FrameIndex RQPP A 0 3
+}
+
+Model RSR_DroppedMag
+{
+	Path "models/bd/BrutalPistol"
+	Model 0 "BrutalPistol.md3"
+	SurfaceSkin 0 0 "rsr_clear.png"
+	SurfaceSkin 0 1 "rsr_clear.png"
+	SurfaceSkin 0 2 "BrutalPistol.png"
+	SurfaceSkin 0 3 "BrutalPistol.png"
+	SurfaceSkin 0 4 "rsr_clear.png"
+	SurfaceSkin 0 5 "rsr_clear.png"
+	Scale 0.3468 0.3468 0.3468
+	Offset -8.8114 0.0117 0.0
+	ZOffset 1.4405
+	USEACTORPITCH
+	USEACTORROLL
+	FrameIndex RQPW A 0 3
+}
+
+Model RSQWS_MP40
+{
+	Path "models/bd/MP40"
+	Model 0 "MP40.md3"
+	SurfaceSkin 0 0 "MP40.png"
+	SurfaceSkin 0 1 "MP40.png"
+	SurfaceSkin 0 2 "MP40.png"
+	SurfaceSkin 0 3 "MP40.png"
+	SurfaceSkin 0 4 "MP40.png"
+	SurfaceSkin 0 5 "MP40.png"
+	SurfaceSkin 0 6 "MP40.png"
+	SurfaceSkin 0 7 "MP40.png"
+	SurfaceSkin 0 8 "MP40.png"
+	SurfaceSkin 0 9 "MP40.png"
+	SurfaceSkin 0 10 "rsr_clear.png"
+	Scale -1.0000 1.0000 1.0000
+	Offset -0.982 -4.470 0.0
+	ZOffset -2.213
+	AngleOffset 3.854
+	PitchOffset 3.363
+	RollOffset 10.974	// batch 3 (lane B): gun to the FBX hand fitted from 1.92
+	NoInterpolation
+	FrameIndex RQMM A 0 2
+}
+
+Model RSQWS_MP40
+{
+	Path "models/bd/MP40"
+	Model 0 "MP40.md3"
+	SurfaceSkin 0 0 "rsr_clear.png"
+	SurfaceSkin 0 1 "MP40.png"
+	SurfaceSkin 0 2 "MP40.png"
+	SurfaceSkin 0 3 "MP40.png"
+	SurfaceSkin 0 4 "MP40.png"
+	SurfaceSkin 0 5 "MP40.png"
+	SurfaceSkin 0 6 "MP40.png"
+	SurfaceSkin 0 7 "MP40.png"
+	SurfaceSkin 0 8 "MP40.png"
+	SurfaceSkin 0 9 "MP40.png"
+	SurfaceSkin 0 10 "MP40.png"
+	Scale -1.0000 1.0000 1.0000
+	Offset -0.982 -4.470 0.0
+	ZOffset -2.213
+	AngleOffset 3.854
+	PitchOffset 3.363
+	RollOffset 10.974	// batch 3 (lane B): gun to the FBX hand fitted from 1.92
+	NoInterpolation
+	FrameIndex RQMM B 0 2
+}
+
+Model RSR_GunParts
+{
+	Path "models/bd/MP40"
+	Model 0 "MP40.md3"
+	SurfaceSkin 0 0 "MP40.png"
+	SurfaceSkin 0 1 "rsr_clear.png"
+	SurfaceSkin 0 2 "rsr_clear.png"
+	SurfaceSkin 0 3 "rsr_clear.png"
+	SurfaceSkin 0 4 "rsr_clear.png"
+	SurfaceSkin 0 5 "rsr_clear.png"
+	SurfaceSkin 0 6 "rsr_clear.png"
+	SurfaceSkin 0 7 "rsr_clear.png"
+	SurfaceSkin 0 8 "rsr_clear.png"
+	SurfaceSkin 0 9 "rsr_clear.png"
+	SurfaceSkin 0 10 "rsr_clear.png"
+	Scale -1.0000 1.0000 1.0000
+	Offset -0.982 -4.470 0.0
+	ZOffset -2.213
+	AngleOffset 3.854
+	PitchOffset 3.363
+	RollOffset 10.974	// batch 3 (lane B): gun to the FBX hand fitted from 1.92
+	NoInterpolation
+	FrameIndex RQMP B 0 2
+}
+
+Model RSR_GunParts
+{
+	Path "models/bd/MP40"
+	Model 0 "MP40.md3"
+	SurfaceSkin 0 0 "rsr_clear.png"
+	SurfaceSkin 0 1 "rsr_clear.png"
+	SurfaceSkin 0 2 "rsr_clear.png"
+	SurfaceSkin 0 3 "rsr_clear.png"
+	SurfaceSkin 0 4 "rsr_clear.png"
+	SurfaceSkin 0 5 "rsr_clear.png"
+	SurfaceSkin 0 6 "rsr_clear.png"
+	SurfaceSkin 0 7 "rsr_clear.png"
+	SurfaceSkin 0 8 "rsr_clear.png"
+	SurfaceSkin 0 9 "rsr_clear.png"
+	SurfaceSkin 0 10 "MP40.png"
+	Scale -1.0000 1.0000 1.0000
+	Offset -0.982 -4.470 0.0
+	ZOffset -2.213
+	AngleOffset 3.854
+	PitchOffset 3.363
+	RollOffset 10.974	// batch 3 (lane B): gun to the FBX hand fitted from 1.92
+	NoInterpolation
+	FrameIndex RQMP A 0 2
+}
+
+Model RSQ_Hands
+{
+	Path "models/bd/MP40"
+	Model 0 "MP40.md3"
+	SurfaceSkin 0 0 "rsr_clear.png"
+	SurfaceSkin 0 1 "rsr_clear.png"
+	SurfaceSkin 0 2 "rsr_clear.png"
+	SurfaceSkin 0 3 "rsr_clear.png"
+	SurfaceSkin 0 4 "rsr_clear.png"
+	SurfaceSkin 0 5 "rsr_clear.png"
+	SurfaceSkin 0 6 "rsr_clear.png"
+	SurfaceSkin 0 7 "rsr_clear.png"
+	SurfaceSkin 0 8 "rsr_clear.png"
+	SurfaceSkin 0 9 "rsr_clear.png"
+	SurfaceSkin 0 10 "MP40.png"
+	Scale -1.0000 1.0000 1.0000
+	Offset 0.0000 0.0000 0.0
+	ZOffset -5.0000
+	NoInterpolation
+	FrameIndex RQMP A 0 2
+}
+
+Model RSR_DroppedMag
+{
+	Path "models/bd/MP40"
+	Model 0 "MP40.md3"
+	SurfaceSkin 0 0 "rsr_clear.png"
+	SurfaceSkin 0 1 "rsr_clear.png"
+	SurfaceSkin 0 2 "rsr_clear.png"
+	SurfaceSkin 0 3 "rsr_clear.png"
+	SurfaceSkin 0 4 "rsr_clear.png"
+	SurfaceSkin 0 5 "rsr_clear.png"
+	SurfaceSkin 0 6 "rsr_clear.png"
+	SurfaceSkin 0 7 "rsr_clear.png"
+	SurfaceSkin 0 8 "rsr_clear.png"
+	SurfaceSkin 0 9 "rsr_clear.png"
+	SurfaceSkin 0 10 "MP40.png"
+	Scale 0.3468 0.3468 0.3468
+	Offset -20.8554 0.0050 0.0
+	ZOffset 1.3215
+	USEACTORPITCH
+	USEACTORROLL
+	FrameIndex RQMW A 0 2
+}
+
+Model RSQWS_NovaRifle
+{
+	Path "models/bd/RailGun"
+	Model 0 "RailGun.md3"
+	SurfaceSkin 0 0 "RailGun.png"
+	// The lens wears its own glass tile, not the gun atlas: both scope lenses were
+	// reprojected to 0..1 (tool/md3_carve_surface.py --project-only) so REAL mode can
+	// render a camera texture through them, which means they no longer sample the
+	// authored skin at all. scope_real.zs swaps this for the camera texture when REAL.
+	SurfaceSkin 0 1 "scope_glass.png"
+	SurfaceSkin 0 2 "RailGun.png"
+	SurfaceSkin 0 3 "RailGun.png"
+	SurfaceSkin 0 4 "rsr_clear.png"
+	Scale -1.0000 1.0000 1.0000
+	Offset -0.895 -5.099 0.0
+	ZOffset -1.747
+	AngleOffset 3.854
+	PitchOffset 3.363
+	RollOffset 10.974	// r9 port (lane B): gun to the FBX hand fitted from 1.92
+	NoInterpolation
+	FrameIndex RQLM A 0 3
+}
+
+Model RSR_GunParts
+{
+	Path "models/bd/RailGun"
+	Model 0 "RailGun.md3"
+	SurfaceSkin 0 0 "rsr_clear.png"
+	SurfaceSkin 0 1 "rsr_clear.png"
+	SurfaceSkin 0 2 "rsr_clear.png"
+	SurfaceSkin 0 3 "rsr_clear.png"
+	SurfaceSkin 0 4 "RailGun.png"
+	Scale -1.0000 1.0000 1.0000
+	Offset -0.895 -5.099 0.0
+	ZOffset -1.747
+	AngleOffset 3.854
+	PitchOffset 3.363
+	RollOffset 10.974	// r9 port (lane B): gun to the FBX hand fitted from 1.92
+	NoInterpolation
+	FrameIndex RQLP A 0 3
+}
+
+Model RSQ_Hands
+{
+	Path "models/bd/RailGun"
+	Model 0 "RailGun.md3"
+	SurfaceSkin 0 0 "rsr_clear.png"
+	SurfaceSkin 0 1 "rsr_clear.png"
+	SurfaceSkin 0 2 "rsr_clear.png"
+	SurfaceSkin 0 3 "rsr_clear.png"
+	SurfaceSkin 0 4 "RailGun.png"
+	Scale -1.0000 1.0000 1.0000
+	Offset 0.0000 0.0000 0.0
+	ZOffset -5.0000
+	NoInterpolation
+	FrameIndex RQLP A 0 3
+}
+
+Model RSR_DroppedMag
+{
+	Path "models/bd/RailGun"
+	Model 0 "RailGun.md3"
+	SurfaceSkin 0 0 "rsr_clear.png"
+	SurfaceSkin 0 1 "rsr_clear.png"
+	SurfaceSkin 0 2 "rsr_clear.png"
+	SurfaceSkin 0 3 "rsr_clear.png"
+	SurfaceSkin 0 4 "RailGun.png"
+	Scale 0.3468 0.3468 0.3468
+	Offset -17.3520 -0.0147 0.0
+	ZOffset 2.1180
+	USEACTORPITCH
+	USEACTORROLL
+	FrameIndex RQLW A 0 3
+}
+
+Model RSQWS_SaturnV
+{
+	Path "models/bd/RPG"
+	Model 0 "RPG.md3"
+	SurfaceSkin 0 0 "RPG.png"
+	SurfaceSkin 0 1 "RPG.png"
+	SurfaceSkin 0 2 "RPG.png"
+	SurfaceSkin 0 3 "RPG.png"
+	SurfaceSkin 0 4 "RPG.png"
+	SurfaceSkin 0 5 "rsr_clear.png"
+	SurfaceSkin 0 6 "rsr_clear.png"
+	SurfaceSkin 0 7 "rsr_clear.png"
+	SurfaceSkin 0 8 "rsr_clear.png"
+	SurfaceSkin 0 9 "rsr_clear.png"
+	SurfaceSkin 0 10 "rsr_clear.png"
+	SurfaceSkin 0 11 "rsr_clear.png"
+	SurfaceSkin 0 12 "rsr_clear.png"
+	Scale -1.0000 1.0000 1.0000
+	Offset 0.259 -4.608 0.0
+	ZOffset 0.657
+	AngleOffset 3.854
+	PitchOffset 3.363
+	RollOffset 10.974	// r9 port (lane B): gun to the FBX hand fitted from 1.92
+	NoInterpolation
+	FrameIndex RQDM A 0 5
+}
+
+Model RSR_GunParts
+{
+	Path "models/bd/RPG"
+	Model 0 "RPG.md3"
+	SurfaceSkin 0 0 "rsr_clear.png"
+	SurfaceSkin 0 1 "rsr_clear.png"
+	SurfaceSkin 0 2 "rsr_clear.png"
+	SurfaceSkin 0 3 "rsr_clear.png"
+	SurfaceSkin 0 4 "rsr_clear.png"
+	SurfaceSkin 0 5 "RPG.png"
+	SurfaceSkin 0 6 "RPG.png"
+	SurfaceSkin 0 7 "RPG.png"
+	SurfaceSkin 0 8 "RPG.png"
+	SurfaceSkin 0 9 "RPG.png"
+	SurfaceSkin 0 10 "RPG.png"
+	SurfaceSkin 0 11 "RPG.png"
+	SurfaceSkin 0 12 "RPG.png"
+	Scale -1.0000 1.0000 1.0000
+	Offset 0.259 -4.608 0.0
+	ZOffset 0.657
+	AngleOffset 3.854
+	PitchOffset 3.363
+	RollOffset 10.974	// r9 port (lane B): gun to the FBX hand fitted from 1.92
+	NoInterpolation
+	FrameIndex RQDP A 0 5
+}
+
+Model RSQ_Hands
+{
+	Path "models/bd/RPG"
+	Model 0 "RPG.md3"
+	SurfaceSkin 0 0 "rsr_clear.png"
+	SurfaceSkin 0 1 "rsr_clear.png"
+	SurfaceSkin 0 2 "rsr_clear.png"
+	SurfaceSkin 0 3 "rsr_clear.png"
+	SurfaceSkin 0 4 "rsr_clear.png"
+	SurfaceSkin 0 5 "RPG.png"
+	SurfaceSkin 0 6 "RPG.png"
+	SurfaceSkin 0 7 "RPG.png"
+	SurfaceSkin 0 8 "RPG.png"
+	SurfaceSkin 0 9 "RPG.png"
+	SurfaceSkin 0 10 "RPG.png"
+	SurfaceSkin 0 11 "RPG.png"
+	SurfaceSkin 0 12 "RPG.png"
+	Scale -1.0000 1.0000 1.0000
+	Offset 0.0000 0.0000 0.0
+	ZOffset -5.0000
+	NoInterpolation
+	FrameIndex RQDP A 0 5
+}
+
+Model RSR_DroppedMag
+{
+	Path "models/bd/RPG"
+	Model 0 "RPG.md3"
+	SurfaceSkin 0 0 "rsr_clear.png"
+	SurfaceSkin 0 1 "rsr_clear.png"
+	SurfaceSkin 0 2 "rsr_clear.png"
+	SurfaceSkin 0 3 "rsr_clear.png"
+	SurfaceSkin 0 4 "rsr_clear.png"
+	SurfaceSkin 0 5 "RPG.png"
+	SurfaceSkin 0 6 "RPG.png"
+	SurfaceSkin 0 7 "RPG.png"
+	SurfaceSkin 0 8 "RPG.png"
+	SurfaceSkin 0 9 "RPG.png"
+	SurfaceSkin 0 10 "RPG.png"
+	SurfaceSkin 0 11 "RPG.png"
+	SurfaceSkin 0 12 "RPG.png"
+	Scale 0.3468 0.3468 0.3468
+	Offset -6.1354 2.7233 0.0
+	ZOffset -3.2269
+	USEACTORPITCH
+	USEACTORROLL
+	FrameIndex RQDW A 0 5
+}
+
+Model RSQ_Hands
+{
+	Path "models/rsq/fbx"
+	Model 7 "fbx_oh_hold_R.md3"
+	Skin 7 "fbx_hand.png"
+	Scale -1.0 1.0 1.0
+	Offset 0.0 -24.0 -10.0
+	FrameIndex RQHN I 7 0	// off-hand FBX lane: was Ermac ammo_hand 3; = the FBX Rifle magazine hold (RQHF A). No shipped gun reaches it now (HoldState: OhHold<letter>)
+	FrameIndex RQHN M 7 14	// was Ermac ammo_hand 6 (pod hold); = the FBX Nuker block hold (RQHF O)
+}
+
+Model RSQWS_MachineRifle
+{
+	Path "models/bd/Rifle"
+	Model 0 "Rifle.md3"
+	SurfaceSkin 0 0 "rsr_clear.png"
+	SurfaceSkin 0 1 "rsr_clear.png"
+	SurfaceSkin 0 2 "Rifle.png"
+	SurfaceSkin 0 3 "rsr_clear.png"
+	SurfaceSkin 0 4 "Rifle.png"
+	SurfaceSkin 0 5 "Rifle.png"
+	Model 1 "M203.md3"	// 1.30: the M203 stays on the gun while the hand reloads it
+	SurfaceSkin 1 0 "M203.png"
+	SurfaceSkin 1 1 "M203.png"
+	SurfaceSkin 1 2 "M203.png"
+	SurfaceSkin 1 3 "M203.png"
+	Scale -1.0000 1.0000 1.0000
+	Offset 0.348 -5.912 0.0
+	ZOffset -1.812
+	AngleOffset 3.854
+	PitchOffset 3.363
+	RollOffset 10.974	// batch 4 (lane B): gun to the FBX hand fitted from 1.92
+	NoInterpolation
+	FrameIndex RQRM C 0 3
+	FrameIndex RQRM C 1 3
+}
+
+Model RSQWS_TITAN
+{
+	Path "models/bd/Nuker"
+	Model 0 "Nuker_rsr.md3"
+	SurfaceSkin 0 0 "Nuker.png"
+	SurfaceSkin 0 1 "Nuker.png"
+	SurfaceSkin 0 2 "Nuker.png"
+	SurfaceSkin 0 3 "rsr_clear.png"
+	SurfaceSkin 0 4 "Nuker.png"
+	SurfaceSkin 0 5 "Nuker.png"
+	Scale -1.1000 1.1000 1.1000
+	Offset 0.118 -2.391 0.0
+	ZOffset 4.448
+	AngleOffset 3.854
+	PitchOffset 3.363
+	RollOffset 10.974	// r12 port (lane B): gun to the FBX hand fitted from 1.92, re-fitted (r4 dense; was 0.463 -2.370 4.577 3.854 3.363 10.974)
+	NoInterpolation
+	FrameIndex RQOM A 0 0
+}
+
+Model RSR_GunParts
+{
+	Path "models/bd/Nuker"
+	Model 0 "Nuker_rsr.md3"
+	SurfaceSkin 0 0 "rsr_clear.png"
+	SurfaceSkin 0 1 "rsr_clear.png"
+	SurfaceSkin 0 2 "rsr_clear.png"
+	SurfaceSkin 0 3 "Nuker.png"
+	SurfaceSkin 0 4 "rsr_clear.png"
+	SurfaceSkin 0 5 "rsr_clear.png"
+	Scale -1.1000 1.1000 1.1000
+	Offset 0.118 -2.391 0.0
+	ZOffset 4.448
+	AngleOffset 3.854
+	PitchOffset 3.363
+	RollOffset 10.974	// r12 port (lane B): gun to the FBX hand fitted from 1.92, re-fitted (r4 dense; was 0.463 -2.370 4.577 3.854 3.363 10.974)
+	NoInterpolation
+	FrameIndex RQOP A 0 0
+}
+
+Model RSQ_Hands
+{
+	Path "models/bd/Nuker"
+	Model 0 "Nuker_rsr.md3"
+	SurfaceSkin 0 0 "rsr_clear.png"
+	SurfaceSkin 0 1 "rsr_clear.png"
+	SurfaceSkin 0 2 "rsr_clear.png"
+	SurfaceSkin 0 3 "Nuker.png"
+	SurfaceSkin 0 4 "rsr_clear.png"
+	SurfaceSkin 0 5 "rsr_clear.png"
+	Scale -1.1000 1.1000 1.1000
+	Offset 0.0000 0.0000 0.0
+	ZOffset -5.0000
+	NoInterpolation
+	FrameIndex RQOP A 0 0
+}
+
+Model RSR_DroppedMag
+{
+	Path "models/bd/Nuker"
+	Model 0 "Nuker_rsr.md3"
+	SurfaceSkin 0 0 "rsr_clear.png"
+	SurfaceSkin 0 1 "rsr_clear.png"
+	SurfaceSkin 0 2 "rsr_clear.png"
+	SurfaceSkin 0 3 "Nuker.png"
+	SurfaceSkin 0 4 "rsr_clear.png"
+	SurfaceSkin 0 5 "rsr_clear.png"
+	Scale 0.3815 0.3815 0.3815
+	Offset -24.9279 0.0016 0.0
+	ZOffset -1.2764
+	USEACTORPITCH
+	USEACTORROLL
+	FrameIndex RQOW A 0 0
+}
+
+Model RSQWS_Minigun
+{
+	Path "models/bd/Minigun"
+	Model 0 "Minigun_rsr.md3"
+	SurfaceSkin 0 0 "Minigun.png"
+	SurfaceSkin 0 1 "Minigun.png"
+	SurfaceSkin 0 2 "rsr_clear.png"
+	SurfaceSkin 0 3 "Minigun.png"
+	SurfaceSkin 0 4 "Minigun.png"
+	SurfaceSkin 0 5 "Minigun.png"
+	SurfaceSkin 0 6 "Minigun.png"
+	Scale -1.0000 1.0000 1.0000
+	Offset -1.156 -5.106 0.0
+	ZOffset -1.923
+	AngleOffset 3.854
+	PitchOffset 3.363
+	RollOffset 10.974	// r9 port (lane B): gun to the FBX hand fitted from 1.92
+	NoInterpolation
+	FrameIndex RQCM A 0 4
+}
+
+Model RSR_GunParts
+{
+	Path "models/rsqws/ammobox"
+	Model 0 "ammobox.md3"
+	Skin 0 "ammoa.png"
+	Scale -1.0000 1.0000 1.0000
+	Offset -6.308 -69.940 0.0
+	ZOffset -20.261
+	AngleOffset 3.854
+	PitchOffset 3.363
+	RollOffset 10.974
+	NoInterpolation
+	FrameIndex RQCP A 0 0
+}
+
+Model RSQ_Hands
+{
+	Path "models/rsqws/ammobox"
+	Model 0 "ammobox.md3"
+	Skin 0 "ammoa.png"
+	Scale -1.0000 1.0000 1.0000
+	Offset 3.442 -63.846 0.0
+	ZOffset -26.866
+	NoInterpolation
+	FrameIndex RQCP A 0 0
+}
+
+Model RSR_DroppedMag
+{
+	Path "models/rsqws/ammobox"
+	Model 0 "ammobox.md3"
+	Skin 0 "ammoa_empty.png"
+	Scale 0.3468 0.3468 0.3468
+	Offset -22.721 -20.785 0.0
+	ZOffset -1.260
+	USEACTORPITCH
+	USEACTORROLL
+	FrameIndex RQCW A 0 0
+}

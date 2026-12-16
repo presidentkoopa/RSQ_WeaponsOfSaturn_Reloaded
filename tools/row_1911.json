@@ -1,0 +1,103 @@
+{
+ "Well": [
+  6.019,
+  1.816,
+  2.887
+ ],
+ "MagCentre": [
+  5.673,
+  2.411,
+  -0.119
+ ],
+ "Grab": [
+  11.939,
+  1.942,
+  4.838
+ ],
+ "Axis": [
+  0.267,
+  -0.175,
+  0.948
+ ],
+ "Pull": [
+  -0.994,
+  -0.082,
+  -0.074
+ ],
+ "WellHook": [
+  0.175,
+  -0.948,
+  0.267
+ ],
+ "HandleHook": [
+  -0.082,
+  -0.074,
+  0.994
+ ],
+ "Offset": [
+  0.838,
+  -8.761,
+  -2.469
+ ],
+ "Scale": [
+  -1.0,
+  1.0,
+  1.0
+ ],
+ "Mouth": 12.49,
+ "MagLen": 11.88,
+ "Travel": 4.08,
+ "BackAt": 0.85,
+ "Channel": 5,
+ "ChargeRule": 1,
+ "BoltRatio": 0.0,
+ "HasHandle": true,
+ "HandleLayers": true,
+ "TopInHand": [
+  0.69,
+  3.937,
+  2.56
+ ],
+ "HandHook": [
+  3.937,
+  4.76,
+  -3.69
+ ],
+ "SprGun": "RQ1M",
+ "SprPart": "RQ1P",
+ "SprWorld": "RQ1W",
+ "ReadySprites": "PIST E",
+ "SndOut": "Pistol/Reload1",
+ "SndIn": "Pistol/Reload2",
+ "SndBack": "rsr/slideback",
+ "SndFwd": "pistol/slide2",
+ "SndLand": "weapons/smallmagdrop",
+ "place": [
+  0.838,
+  -8.761,
+  -2.469,
+  4.715,
+  4.234,
+  11.941
+ ],
+ "axis_old_frame": [
+  0.321,
+  0.0,
+  0.947
+ ],
+ "card_axis_old_frame": [
+  0.243,
+  0.192,
+  0.951
+ ],
+ "Muzzle": [
+  23.79,
+  2.95,
+  5.5
+ ],
+ "CasingPort": [
+  7.5,
+  0.8,
+  5.8
+ ]
+}
