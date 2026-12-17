@@ -508,7 +508,7 @@ flickerlight RSQWS_NOVA_X5 { color 0.3 0.15 0.05 size 72 secondarySize 84 chance
     cp(os.path.join(HERE, 'lib/stubs_melee.zs'), 'zscript/rsq/stubs_melee.zs')
     wr('zscript/rsq/dualtable.zs', dualtable(D))
     own = sorted(os.path.relpath(p, os.path.join(ROOT, 'src')) for p in glob.glob(os.path.join(ROOT, 'src/zscript/**/*.zs'), recursive=True))
-    inc = own + ['zscript/wos/dual.gen.zs', 'zscript/wos/ogsnd.gen.zs', 'zscript/rsq/alias.zs', 'zscript/rsq/stubs.zs', 'zscript/rsq/stubs_melee.zs', 'zscript/rsq/dualtable.zs', 'zscript/rsq/voxtwin.gen.zs', 'zscript/rsq/voxpick.zs', 'zscript/rsq/gcsprites.zs'] + ['zscript/' + f for f in zs_port.FILES] + BASICS
+    inc = own + ['zscript/wos/dual.gen.zs', 'zscript/wos/ogsnd.gen.zs', 'zscript/rsq/alias.zs', 'zscript/rsq/stubs.zs', 'zscript/rsq/stubs_melee.zs', 'zscript/rsq/dualtable.zs', 'zscript/rsq/voxtwin.gen.zs', 'zscript/rsq/voxpick.zs', 'zscript/rsq/gcsprites.zs', 'zscript/wos/gunlook_table.zs'] + ['zscript/' + f for f in zs_port.FILES] + BASICS
     wr('ZSCRIPT.zs', 'version "4.14"\n// %s %s: Weapons of Saturn rebuilt in ZScript for VR, on BD22 VR\'s meshes, hands and reload (RS_Brutal22WeaponsQ)\n' % (NAME, VERSION)
        + ''.join('#include "%s"\n' % i for i in inc))
 
@@ -516,7 +516,7 @@ flickerlight RSQWS_NOVA_X5 { color 0.3 0.15 0.05 size 72 secondarySize 84 chance
     H = ['RSVR_HandSync', 'RSQ_PoseHandler', 'RSVR_MeleeHandler', 'RSQ_Handler', 'RSR_ReloadHandler', 'RSB_Handler', 'RSP_Handler', 'RSK_M203Handler', 'RSQ_Muzzle', 'RSQ_HandTone',
          'RSQ_Start', 'RSA_Casings', 'RSQ_AmmoHud', 'RSQ_Flick', 'RSQ_Ballistics', 'RSQ_FlashHandler', 'RSQ_PlayerRounds', 'RSQ_ShotFX',
          'RSQ_Dual', 'RSQ_DualHands', 'RSQ_DualKey', 'RSQ_VoxPickups', 'RSQ_ScopeReal', 'RSQWS_KickKey', 'RSQ_RocketLock', 'RSQWS_NovaColor', 'RSQWS_PointBlank', 'RSQ_Fists', 'RSQB_GN_ThrowSampler', 'RSQB_GN_Handler', 'RSQB_GN_Scatter',
-         'RSQWS_Handler', 'RSQ_Switch']	# LAST, as GNRC_Reloaded and BD22 VR have them: ahead of RSQ_Fists and the basics, the instant switch put a
+         'RSQWS_Handler', 'RSQ_Switch', 'RSQWS_GunLook']	# LAST, as GNRC_Reloaded and BD22 VR have them: ahead of RSQ_Fists and the basics, the instant switch put a
          # gun raised into the off hand (the Dual key) straight back (rig 2026-12-05: off hand copy at t112, the empty hand again at t114)
     wr('MAPINFO.rsq', 'gameinfo\n{\n\tPlayerClasses = "RSQWS_PistolShotgunPlayer", "RSQWS_Pistol1911Player", "RSQWS_ShotgunMP40Player"\n\tAddEventHandlers = %s\n}\n' % ', '.join('"%s"' % h for h in H))
     dc = ['user bool rsq_dual_start = true;\t// Start With Both Guns: the class\'s second gun in the off hand at the start (RSQWS_Handler)'] + ['user bool rsq_dual_%d = %s;\t// dual %s' % (k, 'true' if d[5] else 'false', d[4]) for k, d in enumerate(D)]
@@ -597,9 +597,13 @@ flickerlight RSQWS_NOVA_X5 { color 0.3 0.15 0.05 size 72 secondarySize 84 chance
     import ownname
     ownname.run(TREE, 'WOSB', note)
 
+    # 6b'. GUN LOOK (owner 2026-12-16): every gun mesh's cube twin, its own model slot, RSQWS_GunLook's table (tools/gunlook.py)
+    import gunlook
+    gst = gunlook.run(TREE, note); gunlook.zscript(TREE, gst, gunlook.slots(TREE, gst, note), note)
+
     # 6c. the options' tooltip panel (2026-12-15): language.rstips and the panel's icon (graphics/rstip) from the built
     # MENUDEF's "// tip:" lines, by the series' own tools/rsmenu/rstips.py in this set's look (its LOOK entry)
-    sys.path.insert(0, os.path.join(ROOT, '..', '..', 'tools', 'rsmenu'))
+    sys.path.insert(0, os.environ.get('RSMENU', os.path.join(ROOT, '..', 'rsq_ubqseries', 'tools', 'rsmenu')))
     import menutool, rstips
     untipped = rstips.build(TREE, menutool, NAME)[4]
     if untipped:

@@ -5,7 +5,7 @@
 <a name="contents"></a>
 <p align="center"><img src="../../design/readme_art/cards/wos_armoury.png" alt="Every weapon in the set, by slot"></p>
 
-<p align="center"><a href="#install"><b>Install</b></a> &middot; <a href="#the-guns"><b>The guns</b></a> &middot; <a href="#reloading"><b>Reloading</b></a> &middot; <a href="#in-vr"><b>In VR</b></a> &middot; <a href="#options">Options</a> &middot; <a href="#keys">Keys</a> &middot; <a href="#with-the-rsq-series">With the RSQ series</a> &middot; <a href="#status">Status</a> &middot; <a href="#credits">Credits</a></p>
+<p align="center"><a href="#install"><b>Install</b></a> &middot; <a href="#the-guns"><b>The guns</b></a> &middot; <a href="#reloading"><b>Reloading</b></a> &middot; <a href="#in-vr"><b>In VR</b></a> &middot; <a href="#options">Options</a> &middot; <a href="#keys">Keys</a> &middot; <a href="#with-the-rsq-series">With the RSQ series</a> &middot; <a href="#gun-look">Gun Look</a> &middot; <a href="#status">Status</a> &middot; <a href="#credits">Credits</a></p>
 
 | | |
 |---|---|
@@ -134,6 +134,7 @@ Reloaded's page layout: short rows, On / Off.
 
 | Section | Row | Default | What it does |
 |---|---|---|---|
+| | Gun Look | Cube | the guns built from cubes, or Original: their own models ([below](#gun-look)) |
 | | VR Hands | On | your hands on the controllers |
 | | Hand Skin Tone | As Drawn | 17 tones |
 | | HUD Ammo | Both | magazine and reserve, or reserve only |
@@ -205,9 +206,45 @@ All optional. Each is found by name at run time; without it nothing happens and 
 
 <p align="center"><img src="../../design/readme_art/mods/wos_reloaded_divider.png" alt=""></p>
 
+<a name="gun-look"></a>
+### Gun Look: the cube guns
+
+<p align="center"><img src="docs/gunlook_cube_guns.png" alt="Weapons of Saturn's guns as cube models in the set's own colors, side and three-quarter" width="900"></p>
+
+**Options > Gun Look: Cube** (the default) or **Original**. Every gun is built from cubes: the shape is the gun's own model,
+the colors are Weapons of Saturn's own, each cube taking the nearest color of the gun's pickup in Voxels of Saturn. Every
+part still moves and hides as before (magazines, slides, bolts, the pump, the barrels, the grenade launcher and its rounds,
+the Rotary Cannon's ammo box), so reloading works the same in both looks. The Nova Rifle's scope glass stays glass: the
+live scope still shows through it. Both hands always wear the same look, and so does anything you hold.
+
+| Gun | Cubes | Faces | Animation frames |
+|---|---|---|---|
+| Beretta | 2.0 mm | 11683 | 24 |
+| 1911 | 2.0 mm | 8550 | 10 |
+| MP40 | 2.0 mm | 15055 | 14 |
+| Riot Gun | 3.9 mm | 11638 | 30 |
+| Coach Gun | 4.4 mm | 7796 | 46 |
+| Maschine Rifle | 5.0 mm | 12177 | 29 |
+| its grenade launcher | 2.2 mm | 12061 | 29 |
+| Rotary Cannon | 2.9 mm | 29900 | 12 |
+| Saturn V | 6.8 mm | 11987 | 30 |
+| Nova Rifle | 2.5 mm | 9885 | 32 |
+| Titan | 3.7 mm | 58169 | 6 |
+
+These guns are animated models: every vertex is stored again in every frame, so each cube gun is kept to 1.5 million vertex
+records and a gun over that is built with larger cubes. `tools/gunlook.py` (its table: `tools/gunlook_cfg.py`) makes them;
+`tools/build.py` runs it on every build.
+
+<p align="right"><a href="#contents">contents &uarr;</a></p>
+
+<p align="center"><img src="../../design/readme_art/mods/wos_reloaded_divider.png" alt=""></p>
+
 <a name="status"></a><img src="../../design/readme_art/heads/wos_reloaded/status.gif" alt="Status" height="44">
 
 Version 1.3: `pk3/WoS_Reloaded_1.3.pk3`, committed 2026-12-14. Open items are in [`../NEXT.md`](../NEXT.md).
+
+Progress, 2026-12-17: Gun Look (the cube guns) built and wired, every option row has its tooltip. Not in the pk3 yet: the
+rig suite has to pass on the new tree first (the build refuses a pk3 without it).
 
 Build it yourself: `python3 tools/build.py`, `python3 tools/compile_check.py out/tree`, `python3 tools/suite.py`,
 then `python3 tools/build.py --pk3`. The build refuses a pk3 without a passing suite.

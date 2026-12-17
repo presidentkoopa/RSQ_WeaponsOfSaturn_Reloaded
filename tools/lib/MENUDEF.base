@@ -77,10 +77,18 @@ OptionValue "RSQ_HandTone"
 	16, "Gold"
 	17, "Black Glove"
 }
+OptionValue "RSQWS_GunLook"
+{
+	1, "Cube"
+	0, "Original"
+}
+
 OptionMenu "RSQ_Options"
 {
 	Class "WOSB_SeriesMenu"	// rows that need an RSQ mod show only when it is loaded (src/zscript/*/seriesmenu.zs)
 	Title "WEAPONS OF SATURN VR 1.3"
+	// tip: Shows your guns built from cubes in Weapons of Saturn's colors, or as their own models.
+	Option "Gun Look", "rsqws_gun_look", "RSQWS_GunLook"
 	// tip: Shows your VR hands on the controllers.
 	Option "VR Hands", "rsq_hands", "OnOff"
 	// tip: Changes the color of your VR hands.

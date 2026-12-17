@@ -2,6 +2,7 @@
 // loading it put the saved values back, a death's reload included; nosave keeps the menu's value through a load and is
 // still kept in the config (its own section, so each starts once from its default). None kept server.
 // RS VR hands and real reload (from BD22 VR, RS_Brutal22WeaponsQ). Options: RSQ_Options in MENUDEF.rsq.
+user int rsqws_gun_look = 1;		// Gun Look (owner 2026-12-16: Cube by default): 1 the cube twins (tools/gunlook.py), 0 the guns' own models
 user bool rsq_hands = true;			// VR hands on the controllers
 user int rsq_hand_tone = 0;			// Hand Skin Tone: 0 as drawn, 1..17 (zscript/rsq/handtone.zs)
 user int rsq_punch = 0;				// BD22 VR's VR Punching (not read here: the basics read rsqb_punch)
