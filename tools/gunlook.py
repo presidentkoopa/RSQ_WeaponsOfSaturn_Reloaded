@@ -405,6 +405,28 @@ def slots(tree, state, note=print):
     return sorted(pairs)
 
 
+def model_order(tree, note=print):
+    """QuestZDoom 17.3 sizes a MODELDEF block by its LAST Model line (at least 4 slots): a slot past that is "Too many
+    models". So in every block the Model line with the highest slot goes last (BD22 VR's handtone_build.py has the rule)."""
+    moved = 0
+    for f in sorted(glob.glob(os.path.join(tree, 'MODELDEF.*'))):
+        t = open(f).read()
+        def block(m):
+            nonlocal moved
+            head, body = m.group(1), m.group(2)
+            lines = body.split('\n')
+            mi = [(i, int(re.match(r'\s*Model\s+(\d+)', l).group(1))) for i, l in enumerate(lines) if re.match(r'\s*Model\s+\d+\s+"', l)]
+            if not mi: return m.group(0)
+            top = max(mi, key=lambda x: x[1]); last = mi[-1]
+            if top[1] < max(last[1] + 1, 4): return m.group(0)		# already inside the block's size
+            ln = lines.pop(top[0]); at = [i for i, l in enumerate(lines) if re.match(r'\s*Model\s+\d+\s+"', l)][-1]
+            lines.insert(at + 1, ln); moved += 1
+            return head + '{' + '\n'.join(lines) + '\n}'
+        t2 = re.sub(r'(Model\s+\S+\s*)\{(.*?)\n\}', block, t, flags=re.S)
+        if t2 != t: open(f, 'w').write(t2)
+    note('gunlook: %d MODELDEF blocks reordered so the highest Model slot is last (QZD sizes a block by its last Model line)' % moved)
+
+
 def zscript(tree, state, pairs, note=print):
     """the table RSQGW_GunLook reads: class, slot, twin path, twin file"""
     rows = []
@@ -430,4 +452,5 @@ if __name__ == '__main__':
     tree = sys.argv[1]
     st = run(tree)
     pr = slots(tree, st)
+    model_order(tree)
     zscript(tree, st, pr)
