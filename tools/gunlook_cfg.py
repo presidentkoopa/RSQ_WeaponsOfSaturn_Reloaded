@@ -19,4 +19,11 @@ GUNS = {
     'models/bd/RailGun/RailGun.md3':           (100.0, 'voxels/SRCGA.kvx'),	# the Nova Rifle's pickup voxel
     'models/bd/Nuker/Nuker.md3':               (110.0, 'voxels/DEBFA.kvx'),
     'models/bd/Nuker/Nuker_rsr.md3':           (110.0, 'voxels/DEBFA.kvx'),
+    # the rest of the arsenal in the Lego look (owner 2026-12-17: complete WoS): the Chainsaw in the chainsaw voxel's colours,
+    # the grenade in the grenade pickup's (SGRNA), the fists in their own texture's (no voxel)
+    'models/bd/Chain_saw/Chain_saw.md3':       (75.0, 'voxels/CSAWA.kvx'),
+    'models/bd/FIST/fistclosed.md3':           (30.0, 'models/bd/FIST/fist.png'),
+    'models/bd/Grenade/nade.md3':              (10.0, 'voxels/SGRNA.kvx'),
+    'models/rsqgn/nade.md3':                   (10.0, 'voxels/SGRNA.kvx'),	# the set's own grenade weapon and the thrown one
+    'models/rsqm203/nade.md3':                 (10.0, 'voxels/SGRNA.kvx'),	# the M203's grenade in flight
 }

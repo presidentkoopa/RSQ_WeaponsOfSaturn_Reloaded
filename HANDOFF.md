@@ -1,5 +1,14 @@
 # WoS_Reloaded handoff (2026-12-17)
 
+## UNDONE (next session, 2026-12-17 05:00; owner's order: GNRC, WoS, then the rest)
+- NEXT after GNRC: Lego look for the fists, Chainsaw, both grenades and the M203's grenade (tools/gunlook_cfg.py, done)
+  with GNRC's newer tools/gunlook.py (affine fit, copied). Not run yet: copy out/tree to /tmp/wos_tree,
+  `python3 tools/gunlook_only.py /tmp/wos_tree` (do NOT run build.py: it clears out/tree and needs the parent mod), check
+  the MODELDEFs, pack with build.py's pack() (models LZMA), deliver as WoS_Reloaded_1.3.2.pk3, copy back, commit.
+- The kick's boot and the hands are not Lego: they wait for the cube hands.
+- Engine launches need the owner's word each time (owner 2026-12-17: "code fixes only"; auto mode blocked a launch). Ask
+  for one batched load check, then build the pk3 and deliver to C:\Users\Command\Desktop\WEAPONTEST.
+
 State: WoS_Reloaded 1.3 as released (pk3/WoS_Reloaded_1.3.pk3, the set folder's pack files = the last suite-passed tree),
 plus GUN LOOK built and wired in tools/ and src/, and applied to out/tree (not committed: out/ is the build's; tree hash
 d27ba92e97da891e in out/tree.sha256). Not yet in a pk3: the owner's rule (no rig launch without his permission,

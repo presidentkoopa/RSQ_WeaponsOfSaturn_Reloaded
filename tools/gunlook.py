@@ -112,6 +112,19 @@ def greedy(F):
     return out
 
 
+def affine(A, B):
+    """the 3x3 move and slide that best takes points A to points B: a rigid part's own move, and also a part that hides by
+    shrinking to a point (the grenade's pin ring and button), which no rigid fit follows"""
+    M = np.linalg.lstsq(np.c_[A, np.ones(len(A))], B, rcond=None)[0]
+    return M[:3].T, M[3]
+
+
+def part_rest(X, r):
+    """the frame a surface is laid out in: the mesh's rest frame, unless the surface is shrunk (hidden) there; then its largest"""
+    ext = [np.ptp(X[k], 0).max() for k in range(len(X))]
+    return r if ext[r] >= 0.9 * max(ext) else int(np.argmax(ext))
+
+
 def kabsch(A, B):
     ca, cb = A.mean(0), B.mean(0); H = (A - ca).T @ (B - cb); U, S, Vt = np.linalg.svd(H)
     d = np.sign(np.linalg.det(Vt.T @ U.T)); R = Vt.T @ np.diag([1, 1, d]) @ U.T
@@ -163,13 +176,14 @@ def sample_mesh(m, q, imgs, pal, reg, glass=()):
     """every surface of the mesh in cubes of q units: (surfaces out, faces)"""
     surfs_out = []; total = 0; r = rest_frame(m); arrs = [np.asarray(im, dtype=float) for im in imgs]
     for si, s in enumerate(m['surfs']):
-        X = np.asarray(s['xyz']); rigid = all(np.abs(X[0] @ R.T + t - X[k]).max() < RIGID_TOL for k in range(1, len(X)) for R, t in [kabsch(X[0], X[k])])
+        X = np.asarray(s['xyz']); rs = part_rest(X, r)
+        rigid = len(X[rs]) >= 4 and all(np.abs(X[rs] @ L.T + t - X[k]).max() < RIGID_TOL for k in range(len(X)) for L, t in [affine(X[rs], X[k])])
         if not rigid or len(s["tris"]) == 0 or si in glass:
             surfs_out.append(dict(s, keep=True)); continue
         acc = {}
         st = np.asarray(s['st'])
         for tri in s['tris']:
-            P = X[r][tri]; U = st[tri]
+            P = X[rs][tri]; U = st[tri]
             e = max(np.linalg.norm(P[1] - P[0]), np.linalg.norm(P[2] - P[0]), np.linalg.norm(P[2] - P[1]))
             n = max(1, int(math.ceil(e / (q * 0.3))))
             a = np.arange(n + 1); wa, wb = np.meshgrid(a, a, indexing='ij'); keep = (wa + wb) <= n
@@ -223,7 +237,10 @@ def sample_mesh(m, q, imgs, pal, reg, glass=()):
         xyz0 = np.array(xyz0); dirs = np.array(dirs)
         fx = []; fn = []
         for k in range(len(X)):
-            R, t = kabsch(X[r], X[k]); fx.append(xyz0 @ R.T + t); fn.append([enc(v) for v in dirs @ R.T])
+            L, t = affine(X[rs], X[k]); fx.append(xyz0 @ L.T + t)
+            try: N = dirs @ np.linalg.inv(L)		# normals: the inverse transpose of the move
+            except np.linalg.LinAlgError: N = dirs @ L.T	# squashed flat to hide: any normal will do
+            fn.append([enc(v / (np.linalg.norm(v) or 1.0)) for v in N])
         surfs_out.append(dict(name=s['name'], flags=s['flags'], shaders=s['shaders'], tris=np.array(tris), cells=cells,
                               xyz=np.array(fx), nrm=np.array(fn, dtype='<i2'), faces=len(F)))
         total += len(F)
