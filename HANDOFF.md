@@ -1,7 +1,7 @@
 # WoS_Reloaded handoff (2026-12-17)
 
 ## UNDONE (next session, 2026-12-17 05:00; owner's order: GNRC, WoS, then the rest)
-- NEXT after GNRC: Lego look for the fists, Chainsaw, both grenades and the M203's grenade (tools/gunlook_cfg.py, done)
+- DONE (1.3.2, delivered unlaunched): Lego look for the fists, Chainsaw, both grenades and the M203's grenade (tools/gunlook_cfg.py, done)
   with GNRC's newer tools/gunlook.py (affine fit, copied). Not run yet: copy out/tree to /tmp/wos_tree,
   `python3 tools/gunlook_only.py /tmp/wos_tree` (do NOT run build.py: it clears out/tree and needs the parent mod), check
   the MODELDEFs, pack with build.py's pack() (models LZMA), deliver as WoS_Reloaded_1.3.2.pk3, copy back, commit.
